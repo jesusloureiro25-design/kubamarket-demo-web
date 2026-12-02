@@ -1,0 +1,8 @@
+/* El carrusel recorta lo que sobresale: dibujar el foco dentro de cada categoría. */
+.filters .filter-chip:focus-visible { outline-offset: -4px; }
+
+/* En móvil, el resumen precede al formulario tanto visualmente como por teclado.
+   En escritorio se conserva el diseño original: detalle a la izquierda y resumen a la derecha. */
+@media (min-width:851px){.checkout-layout>.order-summary{grid-column:2;grid-row:1}.checkout-layout>.stack{grid-column:1;grid-row:1}}
+/* Búsqueda conjunta y accesos de servicio */
+.discovery-list{display:grid;gap:.65rem}.discovery-list button{text-align:left;padding:.8rem 1rem;display:grid;gap:.25rem;background:#fff;color:#004883;border:1px solid #aebeca;border-radius:.65rem;min-height:50px}.discovery-list button:hover,.discovery-list button:focus-visible{background:#edf5fa;outline:2px solid #004883}.discovery-list small{color:#40566c}.market-modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.site-footer a{color:inherit;text-decoration:underline}html{scroll-padding-bottom:6rem}button:focus-visible,input:focus-visible{scroll-margin-block:6rem}@media(max-width:850px){.market-modes{grid-template-columns:repeat(2,minmax(0,1fr))}.market-mode{min-width:0;white-space:normal}}@media(max-width:420px){.market-mode{padding:.5rem}.market-mode small{display:none}.market-mode strong{font-size:1rem}}

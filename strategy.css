@@ -1,0 +1,86 @@
+.strategy-view{font-size:20px;line-height:1.6}.strategy-view p{color:#496274}.strategy-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center;background:#e8f3fa;border:1px solid #d3e5f0;border-radius:22px;padding:44px}.strategy-kicker{font-size:.8rem!important;letter-spacing:.06em;font-weight:800;color:var(--brand)!important;text-transform:uppercase}.strategy-hero h1{font-size:clamp(2.2rem,4vw,3.2rem);line-height:1.1}.strategy-hero h1 span{color:var(--brand)}.strategy-hero>div>p:not(.strategy-kicker){font-size:1.1rem;max-width:700px}.strategy-thesis{padding:30px;border-radius:17px;background:var(--deep);color:white}.strategy-thesis>strong{font-size:.85rem;color:#fecc00}.strategy-thesis h2{font-size:1.65rem;margin-top:14px}.strategy-thesis p{font-size:1rem;color:#d9eaf4}.strategy-thesis>span{display:block;font-size:.8rem;border-top:1px solid #ffffff35;padding-top:16px;color:#d7e9f4}.strategy-shortcuts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 40px}.strategy-shortcuts button{border:1px solid var(--line);background:#fff;border-radius:10px;min-height:50px;padding:10px 17px;font-size:.9rem;font-weight:800;color:var(--brand)}.strategy-section{margin:48px 0;scroll-margin-top:24px}.strategy-section h2{font-size:2rem;margin-bottom:20px}.strategy-intro{max-width:970px;font-size:1.05rem}.strategy-pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}.strategy-pillars article,.strategy-model-grid article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}.strategy-pillars h3{font-size:1.3rem;margin:20px 0 14px}.strategy-pillars p{font-size:1rem}.strategy-status{display:block;font-size:.8rem;color:#3a667f;padding-top:15px;border-top:1px solid #e2edf3}.strategy-market{display:grid;grid-template-columns:1.2fr .8fr;gap:38px;padding:36px;border-radius:19px;background:#f0f4f7;border:1px solid var(--line)}.strategy-market p{font-size:1rem}.strategy-market-evidence{padding:25px;background:#fff;border-radius:14px}.strategy-market-evidence h3{font-size:1.25rem}.strategy-market-evidence ul{padding-left:23px;font-size:.9rem}.strategy-market-evidence li{margin:13px 0}.strategy-market-evidence a{text-decoration:underline;text-underline-offset:4px}.strategy-small{font-size:.85rem!important;line-height:1.5}.strategy-model-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.strategy-model-grid article{display:flex;flex-direction:column;align-items:flex-start;padding:26px}.strategy-model-grid h3{font-size:1.3rem}.strategy-income{color:var(--brand);font-size:.85rem;font-weight:800;background:#eaf3f9;border-radius:8px;padding:7px 10px;margin:8px 0 18px}.strategy-model-grid p{font-size:.95rem}.strategy-model-grid .button{margin-top:auto}.strategy-principle{margin-top:22px;background:#fff8db;border:1px solid #eadca0;border-radius:14px;padding:23px}.strategy-principle strong{font-size:1.1rem}.strategy-principle p{margin:7px 0 0;font-size:1rem}.strategy-calculator{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;margin-top:30px;align-items:start}.strategy-calculator form{background:#fff;border:1px solid var(--line);padding:28px;border-radius:17px}.strategy-calculator label{display:flex;flex-direction:column;gap:9px;font-weight:800;font-size:.9rem}.strategy-calculator input,.strategy-calculator select{font:inherit;min-height:52px;border:1px solid #afc4d5;background:#fff;color:var(--ink);border-radius:9px;padding:12px;width:100%}.strategy-calculator input:focus-visible{outline:3px solid #fecc00;outline-offset:3px}.strategy-calculator label small{font-size:.8rem;font-weight:400;color:var(--muted)}.strategy-mode{margin-bottom:25px}.strategy-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 18px}.strategy-calculator form>p{margin:24px 0 0}.strategy-calculator aside{background:#edf7f2;border:1px solid #bcdbcc;padding:30px;border-radius:17px;position:sticky;top:20px}.strategy-contribution{font-size:2.8rem!important;line-height:1.1;color:#14593c;margin:18px 0!important;overflow-wrap:anywhere}.strategy-contribution.negative{color:#a43135}.strategy-calculator aside p{font-size:.95rem}.strategy-calculator dl{margin:24px 0}.strategy-calculator dl>div{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid #cadae1;font-size:.9rem}.strategy-calculator dd{margin:0;font-weight:800;text-align:right;white-space:nowrap}.strategy-result-note{padding:19px;background:#ffffffa0;border-radius:12px;font-size:.95rem;margin:20px 0}.strategy-moats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:24px 0}.strategy-moats article{border-top:4px solid var(--yellow);padding:21px;background:#fff;border-radius:0 0 13px 13px}.strategy-moats h3{font-size:1.2rem}.strategy-moats p{font-size:.95rem;margin:0}.strategy-roadmap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.strategy-roadmap article{border:1px solid var(--line);border-radius:15px;padding:28px;background:#fff}.strategy-roadmap span{display:inline-block;font-size:.85rem;color:var(--brand);font-weight:800;border-radius:8px;padding:7px 12px;background:#e6f1f8;margin-bottom:18px}.strategy-roadmap h3{font-size:1.3rem}.strategy-roadmap p{font-size:.95rem;margin-bottom:0}.strategy-scorecard{background:#eef4f8;border-radius:20px;padding:36px}.strategy-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.strategy-metrics article{background:#fff;border-radius:13px;padding:23px}.strategy-metrics strong{font-size:1.05rem}.strategy-metrics p{font-size:.95rem;margin:12px 0 0}.strategy-scorecard>.strategy-small{margin-top:25px;margin-bottom:0}.strategy-close{background:#0c3e5c;color:white;border-radius:20px;padding:42px}.strategy-close h2{font-size:2rem}.strategy-close p{color:#daebf6;max-width:900px}.strategy-close .inline-actions{margin-top:25px}
+@media(max-width:1050px){.strategy-hero{grid-template-columns:1fr;padding:34px;gap:25px}.strategy-market{grid-template-columns:1fr}.strategy-model-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.strategy-calculator{grid-template-columns:1fr}.strategy-calculator aside{position:static}.strategy-moats{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.strategy-hero{padding:25px 22px}.strategy-hero h1{font-size:2rem}.strategy-hero>div>p:not(.strategy-kicker){font-size:1rem}.strategy-thesis{padding:23px}.strategy-thesis h2{font-size:1.45rem}.strategy-section{margin:34px 0}.strategy-section h2{font-size:1.65rem}.strategy-kicker{font-size:.75rem!important}.strategy-shortcuts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.strategy-shortcuts button{font-size:.85rem;min-height:58px;text-align:left;padding:12px}.strategy-pillars,.strategy-model-grid,.strategy-roadmap,.strategy-metrics,.strategy-moats{grid-template-columns:1fr}.strategy-pillars article,.strategy-model-grid article{padding:24px}.strategy-market{padding:24px;gap:15px}.strategy-market-evidence{padding:20px}.strategy-inputs{grid-template-columns:1fr}.strategy-calculator form,.strategy-calculator aside{padding:23px}.strategy-calculator label{font-size:1rem}.strategy-calculator dl>div{flex-direction:column;gap:5px}.strategy-calculator dd{text-align:left}.strategy-contribution{font-size:2.5rem!important}.strategy-scorecard{padding:25px 21px}.strategy-close{padding:28px 23px}.strategy-close h2{font-size:1.65rem}.strategy-model-grid .button{width:100%}.strategy-moats{gap:14px}}
+
+/* Linked economics and operational capacity. All rules stay inside the strategy view. */
+.strategy-view [hidden]{display:none!important}
+.strategy-view .strategy-small{font-size:18px!important;line-height:1.55}
+.strategy-view .strategy-kicker{font-size:17px!important}
+.strategy-preset-actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.strategy-preset-actions .button{font-size:18px;min-height:54px}
+.strategy-live-summary{background:#fff8db;border:1px solid #eadca0;border-radius:13px;padding:20px 24px;font-size:21px!important;font-weight:800;color:var(--brand)!important;line-height:1.45}
+.strategy-calculator{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}
+.strategy-form-panel{min-width:0;background:#fff;border:1px solid var(--line);padding:28px;border-radius:17px}
+.strategy-view form label{display:flex;flex-direction:column;gap:9px;min-width:0;font-size:18px;font-weight:800;line-height:1.4}
+.strategy-view form label small{font-size:17px;font-weight:400;line-height:1.5;color:#53677c}
+.strategy-view form input,.strategy-view form select{box-sizing:border-box;width:100%;min-width:0;max-width:100%;min-height:54px;border:1px solid #afc4d5;border-radius:9px;padding:11px 12px;background:#fff;color:var(--ink);font:inherit;font-size:20px}
+.strategy-view form select{white-space:normal;text-overflow:ellipsis}
+.strategy-view form input:focus-visible,.strategy-view form select:focus-visible,.strategy-controls summary:focus-visible,.strategy-table-scroll:focus-visible{outline:3px solid #fecc00;outline-offset:3px}
+.strategy-fieldset{min-width:0;border:0;border-top:1px solid #dce5ed;margin:26px 0 0;padding:22px 0 0}
+.strategy-fieldset legend{float:none;font-size:21px;font-weight:800;color:var(--brand);line-height:1.35;padding:0 10px 0 0;max-width:100%}
+.strategy-controls{border:1px solid #ccdce7;border-radius:12px;margin-top:26px;background:#f7fafc;min-width:0}
+.strategy-controls summary{padding:18px 20px;color:var(--brand);font-size:20px;font-weight:800;line-height:1.4;cursor:pointer;min-height:54px;box-sizing:border-box}
+.strategy-controls[open] summary{border-bottom:1px solid #dce5ed}
+.strategy-controls>.strategy-fieldset{margin:0;padding:24px 20px;border:0}
+.strategy-controls>.strategy-fieldset>legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.strategy-controls>.strategy-inputs{padding:24px}
+.strategy-calculator aside{min-width:0;position:static;background:#f0f6fa;border-color:#c6dbe8}
+.strategy-calculator aside p{font-size:19px}
+.strategy-result-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:20px 0}
+.strategy-result-pair>div{background:#fff;border:1px solid #d8e5ed;border-radius:12px;padding:17px}
+.strategy-result-pair span{display:block;font-size:17px;line-height:1.4;color:#496274;margin-bottom:12px}
+.strategy-result-pair strong{display:block;font-size:27px;line-height:1.2;color:var(--brand);overflow-wrap:anywhere}
+.strategy-view .negative{color:#a43135!important}
+.strategy-calculator dl>div{font-size:18px;align-items:flex-start}
+.strategy-calculator dt{min-width:0}
+.strategy-calculator dd{font-size:19px;white-space:normal;overflow-wrap:anywhere;min-width:100px}
+.strategy-assumption-notes{font-size:17px;line-height:1.55;padding-left:22px;color:#496274}
+.strategy-assumption-notes li+li{margin-top:14px}
+.strategy-result-note{font-size:19px;line-height:1.55}
+.strategy-show-result{display:none}
+.strategy-capacity-panel,.strategy-plans-panel{margin-top:36px;border:1px solid #ccdce7;border-radius:18px;padding:32px;background:#f0f5f9;min-width:0}
+.strategy-capacity-inputs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.strategy-capacity-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:28px 0}
+.strategy-capacity-summary article{background:#fff;border:1px solid #d5e2eb;border-radius:13px;padding:22px;min-width:0}
+.strategy-capacity-summary span{display:block;font-size:18px;font-weight:700;line-height:1.4;color:#496274}
+.strategy-capacity-summary strong{display:block;font-size:28px;line-height:1.25;color:var(--brand);margin:14px 0;overflow-wrap:anywhere}
+.strategy-capacity-summary p{font-size:18px;line-height:1.5;margin-bottom:0}
+.strategy-table-scroll{max-width:100%;overflow-x:auto;border:1px solid #cbdde8;border-radius:12px;background:#fff;scroll-margin-top:20px}
+.strategy-table{width:100%;min-width:560px;border-collapse:collapse;font-size:18px;line-height:1.5}
+.strategy-table th,.strategy-table td{padding:16px;text-align:left;vertical-align:top;border-bottom:1px solid #dce5ed}
+.strategy-table thead th{background:var(--brand);color:#fff;font-size:18px;font-weight:800}
+.strategy-table tbody th{font-weight:700;width:44%}
+.strategy-table tbody tr:nth-child(even){background:#f2f6f9}
+.strategy-table td{text-align:right;font-variant-numeric:tabular-nums}
+.strategy-table tbody tr:last-child th,.strategy-table tbody tr:last-child td{border-bottom:0}
+.strategy-plans-panel{background:#fff}
+.strategy-plans-panel form{max-width:760px;margin:24px 0}
+.strategy-plans-panel .strategy-table{min-width:800px}
+.strategy-plans-panel .strategy-table tbody th{width:24%}
+.strategy-proposed-row{background:#fff8db!important}
+.strategy-validation{border:1px solid #d9aaa2;background:#fff4f1;color:#8b2c25;padding:20px;border-radius:12px;font-size:19px}
+.strategy-validation p{font-size:18px!important;margin-bottom:0;color:#7a3931}
+.strategy-capacity-panel .strategy-result-note{background:#fff}
+@media(max-width:1050px){
+ .strategy-calculator{grid-template-columns:1fr}
+ .strategy-show-result{display:inline-flex;margin-top:24px}
+ .strategy-capacity-inputs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .strategy-capacity-summary{grid-template-columns:1fr}
+ .strategy-result-pair strong{font-size:30px}
+}
+@media(max-width:650px){
+ .strategy-form-panel{padding:23px}
+ .strategy-capacity-panel,.strategy-plans-panel{padding:23px 18px;margin-top:28px}
+ .strategy-capacity-inputs{grid-template-columns:1fr}
+ .strategy-controls>.strategy-inputs{padding:20px 16px}
+ .strategy-controls>.strategy-fieldset{padding:20px 16px}
+ .strategy-controls summary{padding:17px 16px;font-size:19px}
+ .strategy-preset-actions{display:grid;grid-template-columns:1fr}
+ .strategy-preset-actions .button{width:100%;white-space:normal;text-align:center}
+ .strategy-result-pair{grid-template-columns:1fr}
+ .strategy-result-pair strong{font-size:30px}
+ .strategy-live-summary{font-size:20px!important;padding:19px}
+ .strategy-capacity-summary strong{font-size:27px}
+ .strategy-table th,.strategy-table td{padding:14px}
+ .strategy-show-result{width:100%}
+}
