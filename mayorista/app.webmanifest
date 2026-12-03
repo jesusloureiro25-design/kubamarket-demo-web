@@ -1,0 +1,1 @@
+{"name": "KubaMarket Mayorista", "short_name": "KM Mayorista", "display": "standalone", "start_url": "./", "scope": "./", "icons": [{"src": "../assets/kubamarket-192.png", "type": "image/png", "sizes": "192x192"}, {"src": "../assets/kubamarket-512.png", "type": "image/png", "sizes": "512x512"}]}
